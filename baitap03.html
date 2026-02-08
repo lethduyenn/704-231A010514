@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài tập 03 - Slider</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="header">
+      <ul id="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="baitap01.html">Bài Tập 01</a></li>
+        <li><a href="baitap02.html">Bài Tập 02</a></li>
+        <li><a href="baitap03.html">Bài Tập 03</a></li>
+        <li><a href="baitap03.html">Kết quả bài tập 20</a></li>
+        <li><a href="baitap03.html">Kết quả bài tập 21</a></li>
+      </ul>
+    </div>
+
+    <div class="game">
+      <h2>Game đoán số (1 - 100)</h2>
+
+      <input type="number" id="guessInput" placeholder="Nhập số..." />
+      <button id="guessBtn">Đoán</button>
+
+      <p id="message"></p>
+      <p>Số lần thử: <span id="attempts">0</span></p>
+
+      <button id="restartBtn" class="hidden">Chơi lại</button>
+    </div>
+
+    <div class="fireworks hidden">
+      <div class="firework"></div>
+      <div class="firework"></div>
+      <div class="firework"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
